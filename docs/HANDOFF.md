@@ -1,5 +1,21 @@
 # Threadkeeper handoff
 
+## Marketing site interaction and waitlist preview — 2026-12-07
+
+The existing Variation B site now has keyboard-operable illustrative state cells
+and a waitlist that stores email and optional name/role in D1. Only the separate
+[workers.dev preview](https://threadkeeper-marketing-site-preview.drake-t.workers.dev/)
+Worker is bound to that database.
+The production Worker and route were not changed; a live version and a separate
+production D1 database require explicit approval. The preview collects signups
+but does not send email.
+
+Chromium exercised the state cells, evidence switch, and the mobile signup on
+the deployed preview. A repeat submission left exactly one D1 row with its
+original role, an invalid email returned HTTP 400, and the synthetic row was
+removed. The live homepage remained byte-for-byte identical to main. See
+[site operations](../site/README.md) for local testing and deployment boundaries.
+
 ## Equal memory presentation — 2026-10-11
 
 The follow-up UI work makes every origin look like ordinary current memory. Source labels use the same neutral colour and circular marker; inferences and assistant memories no longer resemble pending items. Correction history uses the same monogram as other sources. Availability leads memory details, decorative authoritative stamps are removed, and Record copy explains automatic sharing with optional correction/forgetting. Captures report **memories saved** rather than **accepted**. Exact origin descriptions, source text, revision history, status filters, permissions and all actions are retained. Inquiry and the prototype use the same source presentation. No API, admission, database or recall behavior changed.
