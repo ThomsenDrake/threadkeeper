@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Continuity — Threadkeeper concept A</title>
+  <desc id="desc">A connected trace turns through a hexagonal boundary and back toward the center.</desc>
+  <path fill="#000" d="M12 38 60 10l48 28v14L60 80 36 66V52l24 14 36-21L60 24 24 45v28l36 21 36-21v-8l12-7v22l-48 28-48-28Z"/>
+</svg>

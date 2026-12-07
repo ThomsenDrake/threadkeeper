@@ -1,98 +1,76 @@
-# Threadkeeper — Context Control
+# Threadkeeper
 
-**Brand system / 01 · Review draft**
+**Identity specification · Revision 02**
 
-**Core line:** Give agents the whole picture.
+Open [the full preview](brand-preview.html) locally, without a server or network. Review the [title and console](screenshots/hero.png), [desktop](screenshots/desktop.png), [mobile](screenshots/mobile.png), or [mark drawings](screenshots/marks.png).
 
-Open [the HTML preview](brand-preview.html) locally in a browser; no server or network is needed. Review [desktop](screenshots/desktop.png), [logo concepts](screenshots/marks.png), [UI and voice](screenshots/interface.png), and [mobile](screenshots/mobile.png).
+## 01 / Company and product
 
-## 00 / Positioning
+**Threadkeeper** builds tools that give agents full context about the problem at hand. Full context is the aim, not a guarantee about any particular source set. Show what is known, where it came from, and what is missing.
 
-**Threadkeeper is the company.** We build tools that give agents full context about the problem in front of them. Full context is the aim, not a completeness guarantee: make what is known, where it came from, and what is missing explicit.
+**Cestus** is a Threadkeeper product: an append-only evidence ledger and investigation engine built first for public-records accountability. Reviewers can trace a claim to its source. A model can propose; a person sends every request. On first mention, use **Cestus by Threadkeeper** where the company relationship matters.
 
-**Cestus is a Threadkeeper product.** An append-only evidence ledger and investigation engine built first for public-records accountability. It records evidence and decisions over time, lets reviewers trace claims back to source material, and leaves sending requests to people. Use **“Cestus by Threadkeeper”** on first mention where a company endorsement is useful; use **“Cestus”** thereafter.
+**Naming transition:** The existing memory tool remains **Threadkeeper** until it is renamed. Say **the Threadkeeper memory tool** to distinguish it from the company. It is not Cestus.
 
-**Naming transition:** The existing memory tool keeps the name **Threadkeeper** for now. Where both meanings appear, write **“the Threadkeeper memory tool”** for the legacy product and **“Threadkeeper”** for the company. Do not rename the memory tool, describe it as Cestus, or carry its existing visual identity into the new brand.
-
-| Audience | What we make clear |
+| Audience | Lead with |
 | --- | --- |
-| Developers | Give agents sources, state and constraints they can inspect. |
-| Teams buying for staff agents | Make evidence and review boundaries legible to staff. |
-| Individual AI power users | Start with the relevant history; see what is still missing. |
+| Developers | Inspectable sources, agent state, and constraints |
+| Teams buying for staff agents | Traceable evidence and explicit review boundaries |
+| Individual AI power users | Relevant history and visible gaps |
 
-## 01 / Palette
+## 02 / Color and type
 
 | Token | Hex | RGB | Use |
 | --- | --- | --- | --- |
-| Void | `#100C0C` | 16, 12, 12 | Canvas |
-| Bay | `#1B1312` | 27, 19, 18 | Raised panels and cards |
-| Bone | `#F9E7D5` | 249, 231, 213 | Primary text on dark surfaces; light reversal |
-| Ash | `#C7A99A` | 199, 169, 154 | Secondary copy and captions |
-| Frame | `#5E3E36` | 94, 62, 54 | Decorative dividers; not the sole control boundary |
-| Flare | `#FF6038` | 255, 96, 56 | Brand, display type and primary actions |
-| Beacon | `#FFC15A` | 255, 193, 90 | Pending review and caution |
-| Trip | `#FF5067` | 255, 80, 103 | Blocked or failed states |
-| Trace | `#A8E96D` | 168, 233, 109 | Verified or ready states |
-| Link | `#76DFEC` | 118, 223, 236 | Source references, active links and focus |
+| Black | `#000000` | 0, 0, 0 | Console and title field |
+| White | `#F6F3E7` | 246, 243, 231 | Title, reading, drafting-stock reversal |
+| Orange | `#FF6A00` | 255, 106, 0 | Frame lines, section coordinates, source geometry |
+| Amber | `#FFC54D` | 255, 197, 77 | Queued or pending verification |
+| Green | `#39FF14` | 57, 255, 20 | Confirmed readings only; use sparingly |
+| Red | `#FF3040` | 255, 48, 64 | A blocked action or failed source |
+| Gray | `#ABA99F` | 171, 169, 159 | Secondary text and neutral annotations |
 
-Keep dark surfaces dominant. Flare is the identity color; Beacon, Trip and Trace communicate specific states, never decoration. Pair each with an icon or plain-language label. Use Void lettering on solid Flare, not Bone. Reserve Frame for nonessential structure; use Link for a persistent focus outline. Keep body text at WCAG AA contrast (4.5:1); never put it over active textures.
+Use black lettering on solid red or orange. On black, reserved state colors always accompany explicit text. Aim for WCAG AA contrast (4.5:1) for reading text and never place it over scanlines.
 
-## 02 / Typography
+- **Title and wordmark:** Shippori Mincho B1 ExtraBold (800; fallbacks: Noto Serif CJK JP, Georgia, serif). Use white on black, uppercase for short Latin titles, about 74–188 px on title cards, approximately .75 horizontal scale and .8 line height. Break the title deliberately, not into a regular ladder of headings. Use the one-line name for the lockup.
+- **Readout:** IBM Plex Mono Regular (400; fallbacks: Consolas, monospace), 11–14 px. Align numbers and labels on a common axis. Uppercase only short codes and states.
+- **Prose:** Platform sans-serif at 16 px or larger, sentence case. Real Japanese labels translate the adjacent instrument labels: 文脈 (context), 出典 (source), 照合 (verification), 保留 (hold). No decorative or invented Japanese.
 
-| Role | Face / fallbacks | Specification |
-| --- | --- | --- |
-| Display | Barlow Condensed / Impact / Arial Narrow / system sans | 800; uppercase for short statements; tight tracking (`-.025em`) and line height around `.8–.9`; 56–160 px hero, 40–72 px section heads |
-| Reading | System UI / Segoe UI / sans-serif | 400; sentence case; 16–18 px at 1.5–1.65; keep prose near 65 characters per line |
-| Signal | IBM Plex Mono / Consolas / Liberation Mono / monospace | 400; 12–14 px at 1.45; uppercase and `.08em` tracking only for short IDs, labels and readings |
+Both fonts are available through Google Fonts under SIL OFL 1.1. The preview embeds Latin faces plus the Japanese glyphs it uses, with notices in the HTML source.
 
-Barlow Condensed and IBM Plex Mono are available from Google Fonts under SIL OFL 1.1; the preview embeds Latin WOFF2 fonts and includes the notices in its source. Body UI uses the platform font.
+## 03 / Grid and instruments
 
-The display face sets urgency, not volume everywhere. Put one statement on the title card; explain it in sentence case beneath. Never use condensed uppercase for paragraphs, instructions or accessibility-critical copy.
-
-## 03 / Grid and composition
-
-- **Structure:** 12 columns on desktop, 8 on tablet, 4 on mobile. Gutters are 24 px on desktop and 16 px on mobile. Start with an 8 px spacing unit (8 / 16 / 24 / 32 / 48 / 64); use 4 px for tight offsets and 1 px for rules.
-- **Hierarchy:** One dominant field, then a meaningful sidecar or instrument strip. Align labels and rows to common edges. Mobile stacks the narrative first, followed by the figure, then the data; keep reading order intact rather than shrinking a desktop dashboard.
-- **Instrument layer:** Honeycomb cells frame spatial data and scanlines frame a diagnostic figure. Keep these low intensity, outside prose and interactive states. Clipped corners, fiducials and registration ticks are framing, not required decoration on every card.
-- **Density:** Keep HUD data aligned and compact without shortening touch targets; controls should have a 44 px hit area. Use breathing room around the primary message.
+- **Coordinate system:** 12 columns desktop, 8 tablet, 4 mobile; start with 8 px spacing and 24 px gutters on desktop (16 px on mobile). Thin rules and ticks subdivide a surface; avoid surrounding ordinary copy in panels. Set one dominant readout next to a narrower reference rail; break the grid for meaningful alarms. On mobile keep title, figure, then state.
+- **Instrument geometry:** Use six-sided cells for discrete states and hairline rulers for scale. A trace describes sampled data; label drawings or values simulated when they are. Keep scanlines low-contrast inside instrument fields, off copy and controls. No flashing. Keep links and controls keyboard-visible with generous hit areas.
+- **State vocabulary:** `A-01 / Source linked` (green), `B-04 / Review pending` (amber), `E-12 / Source missing` (red). Include a source coordinate where useful. State labels carry the meaning without color; IDs point to the same entries in diagrams and readout tables. A missing source is not proof that no evidence exists.
+- **Emergency band:** One red hard-edged field with diagonal cuts or striping. Reserve it for a blocked action. State what failed and what to do next. Do not promote routine prompts to warnings.
 
 ## 04 / Marks
 
-| Concept | Artwork | Intent |
+| Concept | Artwork | Construction |
 | --- | --- | --- |
-| **01 / Context Lock** · recommended | [SVG](logos/context-lock.svg) | Opposed brackets delimit the context; a diagonal joins the two sides into a usable trace. |
-| **02 / Relay Gate** · alternate | [SVG](logos/relay-gate.svg) | Inward-facing gates converge on one reference point. |
-| **03 / Trace Index** · alternate | [SVG](logos/trace-index.svg) | Stepped rails and a detached index point suggest preserved history and a retrievable reference. |
+| **A / Continuity** · recommended | [SVG](logos/continuity.svg) | One continuous solid ribbon turns through a hexagonal perimeter, doubles back toward a source, and leaves the interior open. It represents a claim retaining a path to its evidence. Built from 12-unit horizontal steps and 7-unit vertical rises, with 14-unit thickness on the slanted course, measured vertically. |
+| **B / Register** · alternate | [SVG](logos/register.svg) | Three offset traces share a diagonal around 30° but remain individually readable. A record can be located without flattening it into the adjacent entries. |
 
-These are alternatives for the **company**, not three product logos. Pair Context Lock with the Barlow Condensed **THREADKEEPER** wordmark in a single horizontal line where space allows. Leave at least one bracket stroke (15% of the visible mark width) on each side. Minimum symbol width: 24 px digital / 8 mm print. Use Flare on Void, Bone on Void, or Void on Bone; do not add glow, gradients, outlines, rotations, or imagery inside the mark. Use the standalone mark when the company name is already present or the placement has an accessible name.
+These are alternate company marks, not separate product logos. Allow at least **12 drawing units** of clear space beyond the mark’s visible edges. In a horizontal lockup align the symbol and the one-line Shippori Mincho **THREADKEEPER** by optical center; use one clear-space unit or more between them. Set the standalone symbol at 24 px wide minimum (8 mm for print); use black on White or White on black. No glow, rotation, gradients, or stroke-only copies. Add an accessible name when no adjacent wordmark supplies one.
 
-## 05 / Interface motifs
+## 05 / Voice
 
-| Motif | Behavior |
-| --- | --- |
-| Bracketed labels | Use for short namespaces such as `[ SOURCE ]`. Do not bracket every field. |
-| Signal stack | Combine a state word, icon and color. Example: **Source linked** / **Review pending** / **Evidence unavailable**. Do not imply completeness from partial coverage. |
-| Hazard chevrons | Reserve for a blocked boundary or handoff requiring attention; use muted framing when no action is needed. Use warning copy with the motif; never rely on striping alone. |
-| Source coordinates | Prefer meaningful locators such as `[ SOURCE ] FILE 07 / P. 12` to fictional UI telemetry. Decorative diagnostics must be labeled illustrative. |
-| Scan / hex field | Make it static by default. Never flash a blocker; any future animation must respect reduced-motion preferences. |
-
-## 06 / Voice
-
-**Direct. Evidential. Calm under pressure.** Lead with the state, separate an observation from an inference, and end with the next action when there is one.
+Lead with the observed state. Distinguish a source from a conclusion; distinguish a proposed action from one already taken. End with the next action when one exists.
 
 | Do | Don’t |
 | --- | --- |
-| “We found 4 source records. 2 still need review.” | “We have complete intelligence.” |
-| “Evidence unavailable. This page could not be read.” | “No evidence exists.” |
-| “Draft ready. Review it before sending.” | “Request sent.” when only a draft exists |
-| “Open the source on page 12.” | “Engage the evidence subsystem.” |
+| “Four source records found. Two need review.” | “Complete intelligence acquired.” |
+| “Source missing. Page 12 could not be read.” | “No evidence exists.” |
+| “Draft ready. Review before sending.” | “Request sent.” when only a draft exists |
+| “Open file 07, page 12.” | “Engage the evidence subsystem.” |
 
-**Company copy:** “Give agents the whole picture.”
+Use compact labels in diagnostics. Use plain sentences in explanations. Never speak as if the model sent something it only drafted.
 
-**Product copy:** “Cestus keeps an evidence trail you can check.”
+## 06 / Reference boundary
 
-## 07 / Evoke, don’t copy
+The typographic reference is the compressed, high-contrast Mincho of *Neon Genesis Evangelion* title cards. The interface reference is the visual grammar of its NERV consoles: clipped diagnostic geometry, fine rules, mixed scripts, dense state readouts, and abrupt shifts to emergency red. Translate those principles into new geometry, wording and layouts. Do not use franchise logos, NERV’s fig leaf, screenshots, exact layouts, alerts, overlays, character art, taglines, or marks; do not imply endorsement.
 
-The reference is the visual tension of the NERV interface in *Neon Genesis Evangelion*: hard crops, high-contrast signals, compressed title cards, and sparse diagnostic ornament. Use those principles to build a new identity. Do not reuse NERV’s name as branding, its emblem or fig leaf, taglines, exact screen compositions, screenshots, character art, show-specific alerts, or any other franchise marks. Do not imply endorsement. Keep Japanese lettering out unless it conveys real localized information. Treat the proposed marks as concepts pending normal trademark clearance.
+Background reading: [Monotype / Fontworks on Matisse EB](https://fontworks.co.jp/column/394/) and [Peiran Tan on the show’s title cards and interfaces](https://fontsinuse.com/uses/28760/neon-genesis-evangelion).
 
-This is a complete visual reset: no Keeper’s Clasp, locks or keys, projector/dial motif, engraved Palatino typography, or gold-led palette from the current Threadkeeper site.
+Clear the chosen company mark before adoption. This is a clean break from the existing gold, engraved type, lock-and-key and projector/dial identity.
