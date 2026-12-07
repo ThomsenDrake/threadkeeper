@@ -12,4 +12,7 @@ sourceButtons.forEach((button) => {
     linkedDetail.hidden = showMissing;
     missingDetail.hidden = !showMissing;
   });
+  button.disabled = false;
 });
+
+document.querySelector('.source-instruction').textContent = 'Choose a source to inspect its trace.';

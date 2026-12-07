@@ -82,7 +82,8 @@ h1 span+span{margin-left:10cqw}
 .source-button strong{font-size:16px;line-height:1.4;font-weight:500}
 .source-button>.mono:first-child{color:var(--gray)}
 .source-button[aria-pressed="true"]{box-shadow:inset 4px 0 var(--orange);background:#1b1006}
-.source-button:hover{background:#211207}
+.source-button:not(:disabled):hover{background:#211207}
+.source-button:disabled{cursor:default}
 .source-button .source-state{color:var(--green);font-size:10px;letter-spacing:0}
 .source-button[data-source="missing"] .source-state{color:var(--red)}
 .source-arrow{position:absolute;right:17px;top:17px;color:var(--orange)}
