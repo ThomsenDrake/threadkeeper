@@ -269,85 +269,178 @@ a:focus-visible { outline:2px solid var(--amber); outline-offset:3px }
 .trip-strip strong { display:block; align-self:stretch; background:var(--red); color:var(--black); padding:7px 8px }
 .trip-strip .mono { font-size:11px }
 .trip-strip .hold { text-align:right }
-.instrument { font:400 13px var(--mono); fill:var(--orange) }
-.chapter { margin-top:64px; scroll-margin-top:16px }
-.chapter { display:grid; grid-template-columns:122px minmax(0,1fr); gap:0 30px; border-top:1px solid var(--orange) }
-.chapter > :not(.rail) { grid-column:2 }
-.rail { grid-row:1/span 4; display:grid; align-content:start; gap:6px; color:var(--orange); border-right:1px solid currentColor; padding:13px 12px 12px 0 }
-.rail span:first-child { font:800 68px/.77 var(--mincho); letter-spacing:-.09em }
-.rail h2 { color:var(--white); font:inherit; text-transform:uppercase }
-.rail span:last-child { color:var(--gray); border-top:1px solid var(--line); padding-top:5px }
-.entity { display:grid; grid-template-columns:repeat(12,minmax(0,1fr)); gap:var(--gutter); padding:24px 0 0 }
-.entity-main { grid-column:span 7; padding-right:12px }
-.entity-main p+p { margin-top:16px }
-.entity-main .intro { font:800 clamp(24px,3vw,43px)/1.17 var(--mincho); max-width:29ch }
-.audience { grid-column:span 5; align-self:end; border-left:1px solid var(--line); padding-left:12px }
-.audience div { padding:8px 0; border-top:1px solid var(--line) }
-.audience dt { color:var(--amber) }
-.audience dd { font-size:15px; margin-top:4px }
-.signals { display:grid; grid-template-columns:minmax(0,7fr) minmax(0,5fr); gap:var(--gutter); padding-top:16px }
-.tokens { width:100%; border-collapse:collapse; text-align:left; table-layout:fixed }
-.tokens col:first-child { width:44px }
-.tokens col:nth-child(2) { width:25% }
-.tokens col:nth-child(3) { width:33% }
-.tokens th,.tokens td { border-bottom:1px solid var(--line); padding:8px 7px; vertical-align:middle }
-.tokens thead th { font-weight:400; color:var(--orange) }
-.tokens tbody th { font-weight:700 }
-.tokens td:last-child { font-size:14px }
-.chip { display:block; width:28px; height:26px; background:var(--chip); border:1px solid var(--line) }
-.type { border-left:1px solid var(--line); padding-left:16px }
-.type-entry + .type-entry { border-top:1px solid var(--line); margin-top:12px; padding-top:10px }
-.type-entry h3 { color:var(--orange); margin-bottom:5px }
-.type-entry p { font-size:14px }
-.type-entry .mincho { font:800 clamp(36px,5.4vw,80px)/1.04 var(--mincho); transform:scaleX(.77); transform-origin:left center; letter-spacing:-.06em }
-.type-entry .readout { color:var(--green) }
-.side-note { margin-top:13px; max-width:79ch; font-size:14px }
-.instrument-layout { display:grid; grid-template-columns:minmax(0,4fr) minmax(0,8fr); gap:var(--gutter); margin-top:20px }
-.spec-list { font-size:15px; padding:0; margin:0; list-style:none }
-.spec-list li { padding:9px 0; border-top:1px solid var(--line) }
-.spec-list b { display:block; color:var(--orange); margin-bottom:3px }
-.readout-board { min-width:0; border:1px solid var(--orange) }
-.readout-caption { padding:7px 10px; border-bottom:1px solid var(--orange); color:var(--orange); display:flex; flex-wrap:wrap; gap:3px 12px; justify-content:space-between }
-.readout-board svg { width:100% }
-.states { border-collapse:collapse; width:100%; text-align:left; table-layout:fixed }
-.states td,.states th { border-top:1px solid var(--line); padding:8px 10px; font-weight:400 }
-.states thead th { color:var(--gray) }
-.states th:first-child { width:64px }
-.states td:nth-child(3) { color:var(--gray) }
-.states .ok { color:var(--green) }
-.states .warn { color:var(--amber) }
-.states .err { color:var(--red) }
-.seal-board { background:var(--white); color:var(--black); padding:18px max(24px,calc((100% - min(1328px,100% - 96px)) / 2)) 26px }
-.seal-board { border-top:9px solid var(--orange) }
-.seal-board .rail { color:var(--black) }
-.seal-board .rail h2 { color:var(--black) }
-.seal-board .rail span:last-child { color:var(--black) }
-.draft { display:grid; grid-template-columns:minmax(0,8fr) minmax(0,4fr); gap:var(--gutter); margin-top:16px }
-.draft-main { border-right:1px solid var(--black); padding-right:24px }
-.draft-main svg { width:100%; max-height:450px }
-.draft-side { display:grid; grid-template-rows:auto auto 1fr; align-content:start; gap:12px }
-.draft-side svg { width:min(168px,100%); justify-self:center }
-.draft-note { font-size:14px; margin-top:4px }
-.drawing-id { display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 12px; border-top:1px solid currentColor; padding-top:6px }
-.lockup { display:flex; align-items:center; justify-content:center; overflow:hidden; padding:18px 10px; background:var(--black); color:var(--white); gap:12px }
-.lockup svg { flex:none; width:46px }
-.lockup b { font:800 clamp(26px,5.7vw,72px)/1 var(--mincho); letter-spacing:-.058em }
-.voice-table { border-collapse:collapse; text-align:left; table-layout:fixed; width:100%; margin-top:18px }
-.voice-table td,.voice-table th { vertical-align:top; border-bottom:1px solid var(--line); padding:9px 12px 9px 0 }
-.voice-table td:nth-child(2),.voice-table th:nth-child(2) { border-left:1px solid var(--line); padding-left:14px }
+.plate { scroll-margin-top:12px }
+.tag { color:var(--orange); text-transform:uppercase; letter-spacing:.08em }
+.ledger-plate { padding-block:70px 56px }
+.cestus-title { display:grid; grid-template-columns:minmax(0,1fr) 180px; align-items:end; column-gap:16px; border-bottom:1px solid var(--white); padding-bottom:15px }
+.cestus-title h2 { font:800 clamp(76px,19vw,242px)/.83 var(--mincho); letter-spacing:-.09em; transform:scaleX(.74); transform-origin:left }
+.cestus-title .tag { margin-bottom:10px; color:var(--white) }
+.cestus-index { border-left:1px solid var(--white); padding-left:12px }
+.cestus-index .jp { font-size:23px }
+.cestus-index p + p { margin-top:6px }
+.ledger { border:1px solid var(--orange); margin-top:24px }
+.ledger-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:4px 12px; padding:7px 10px; background:var(--orange); color:var(--black) }
+.ledger-layout { display:grid; grid-template-columns:minmax(0,26fr) minmax(0,48fr) minmax(0,26fr) }
+.ledger-pane { min-width:0; padding:14px }
+.ledger-pane + .ledger-pane { border-left:1px solid var(--orange) }
+.ledger-pane h3 { color:var(--orange); border-bottom:1px solid var(--line); padding-bottom:5px }
+.ledger-sources,.queue { list-style:none; margin:0; padding:0 }
+.ledger-sources li { padding:9px 0; border-bottom:1px solid var(--line); display:grid; grid-template-columns:auto minmax(0,1fr); gap:3px 8px }
+.ledger-sources li span:last-child { grid-column:2 }
+.ledger-sources .selected { color:var(--green) }
+.pane-trace dl { margin:9px 0 0; display:grid; grid-template-columns:auto minmax(0,1fr); gap:4px 12px }
+.pane-trace dt { color:var(--gray) }
+.pane-trace dd { overflow-wrap:anywhere }
+.source-sheet { background:var(--white); color:var(--black); padding:12px 15px 14px; margin-top:13px; clip-path:polygon(0 0,calc(100% - 13px) 0,100% 13px,100% 100%,0 100%) }
+.source-sheet .letterhead { border-bottom:1px solid; padding-bottom:4px }
+.source-excerpt { display:grid; grid-template-columns:24px minmax(0,1fr); align-items:start; gap:7px; margin-top:9px }
+.source-excerpt .line-numbers { border-right:1px solid currentColor }
+.source-sheet q { display:block; font:800 clamp(16px,2.5vw,28px)/1.16 var(--mincho); max-width:25ch }
+.queue li { padding:8px 0; border-bottom:1px solid var(--line) }
+.queue b { display:block; font-weight:400 }
+.queue .pending { color:var(--amber) }
+.queue .hold { color:var(--red) }
+.ledger-foot { display:flex; justify-content:space-between; flex-wrap:wrap; gap:3px 12px; padding:5px 10px; border-top:1px solid var(--orange); color:var(--orange) }
+.ink-plate { border-block:1px solid var(--orange); display:grid; grid-template-columns:repeat(24,minmax(0,1fr)); grid-template-rows:148px 90px 59px }
+.ink { min-width:0; display:flex; flex-direction:column; justify-content:space-between; padding:10px 13px; border:1px solid var(--black); background:var(--ink); color:var(--black) }
+.ink b { font-weight:400; text-transform:uppercase }
+.ink.black { grid-area:1/1/4/14; color:var(--white); border-color:var(--orange); border-left:0 }
+.ink.black h2 { font:800 clamp(46px,8.3vw,108px)/.8 var(--mincho); letter-spacing:-.08em; padding-block:8px }
+.ink.red { grid-area:1/14/2/25 }
+.ink.orange { grid-area:2/14/3/25 }
+.ink.white { grid-area:3/14/4/18 }
+.ink.gray { grid-area:3/18/4/21 }
+.ink.amber { grid-area:3/21/4/23 }
+.ink.green { grid-area:3/23/4/25 }
+.type-plate { padding-block:76px 88px }
+.film { display:grid; grid-template-columns:68px 1fr; border:1px solid var(--white) }
+.film-rail { display:flex; align-items:center; justify-content:center; background:var(--white); color:var(--black) }
+.film-rail span { writing-mode:vertical-rl }
+.film-bed { display:grid; grid-template-columns:minmax(0,5fr) minmax(0,2fr); padding:16px 17px; column-gap:24px; min-width:0 }
+.film-title { min-width:0; container-type:inline-size; overflow:clip }
+.film-title h2 { color:var(--gray); margin-bottom:12px }
+.film-title p { font:800 clamp(55px,27cqw,174px)/.8 var(--mincho); letter-spacing:-.076em }
+.film-title p span { display:block; width:max-content; transform:scaleX(.65); transform-origin:left }
+.film-title p span:nth-child(2) { margin-left:18cqw }
+.film-title p span:nth-child(3) { margin-left:8cqw }
+.film-annotations { align-self:end; min-width:0; border-left:1px solid var(--white); padding:0 0 0 14px }
+.film-annotations dt { color:var(--orange); padding-top:8px }
+.film-annotations dd { border-bottom:1px solid var(--line); padding-bottom:6px }
+.readout-sample { display:grid; grid-template-columns:minmax(120px,.48fr) minmax(0,1fr); margin-left:15%; background:var(--white); color:var(--black); padding:12px 14px; gap:3px 20px }
+.readout-sample pre { font:inherit; margin:0; white-space:pre-wrap; overflow-wrap:anywhere }
+.interface-plate { border-top:1px solid var(--orange) }
+.sequence-head { display:flex; flex-wrap:wrap; justify-content:space-between; gap:5px 14px; padding-block:7px }
+.standby-sequence { display:grid; grid-template-columns:minmax(0,37fr) minmax(0,63fr); border-top:1px solid var(--line); list-style:none; margin:0; padding:0 }
+.phase { padding:12px 0 15px; min-width:0; position:relative }
+.phase + .phase { padding-left:14px; border-left:1px solid var(--line) }
+.phase.ok { color:var(--green) }
+.phase.pending { color:var(--amber) }
+.phase b { display:block; font:800 clamp(20px,3vw,44px)/1 var(--mincho); letter-spacing:-.04em; margin-block:3px 8px }
+.phase p { color:var(--white) }
+.takeover { background:var(--red); color:var(--black) }
+.takeover .sheet { display:grid; grid-template-columns:clamp(66px,16vw,250px) minmax(0,1fr) 106px; align-items:center }
+.fault-ident { padding:16px 12px 16px 0; min-width:0 }
+.fault-ident b { display:block; font:800 clamp(35px,7vw,103px)/1 var(--mincho); letter-spacing:-.09em }
+.fault-main { border-inline:1px solid var(--black); padding:10px 16px 14px; min-width:0; overflow:clip; container-type:inline-size }
+.fault-main strong { display:block; width:max-content; font:800 clamp(45px,30cqw,202px)/.81 var(--mincho); letter-spacing:-.08em; transform:scaleX(.65); transform-origin:left; padding-block:10px 12px }
+.fault-stripes { height:100%; border-right:1px solid var(--black); background:repeating-linear-gradient(-52deg,var(--black) 0 10px,transparent 10px 28px) }
+.terminal { margin-block:23px 65px; display:grid; grid-template-columns:minmax(105px,22%) minmax(0,1fr); border:1px solid var(--line) }
+.terminal figcaption { border-right:1px solid var(--line); color:var(--orange); padding:8px 10px }
+.terminal pre { margin:0; padding:8px 12px; font:inherit; white-space:pre-wrap; overflow-wrap:anywhere }
+.terminal .prompt { color:var(--green) }
+.terminal .flag { color:var(--red) }
+.marks-plate { background:var(--white); color:var(--black); padding-block:18px 32px }
+.mark-header { border-block:1px solid var(--black); padding-block:7px; display:flex; gap:4px 12px; justify-content:space-between }
+.press-sheet { display:grid; grid-template-columns:minmax(0,64fr) minmax(0,36fr); gap:18px; padding-block:15px 18px }
+.construction { min-width:0; border-right:1px solid var(--black); padding-right:18px }
+.construction svg { width:100%; max-height:500px }
+.construction figcaption,.mark-uses figcaption { border-top:1px solid var(--black); padding-top:5px }
+.mark-uses { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:16px; align-content:start }
+.mark-uses figure { min-width:0 }
+.app-face { display:grid; place-items:center; aspect-ratio:1; max-width:155px; background:var(--black); color:var(--white); margin-bottom:6px }
+.app-face svg { width:76%; height:auto }
+.favicon-face { display:flex; flex-wrap:wrap; align-items:flex-end; gap:5px; padding-block:12px 9px; height:min(11vw,155px) }
+.favicon-face div { display:grid; justify-items:center; gap:2px; min-width:0 }
+.favicon-face svg { max-width:none; display:block }
+.identity-badge { grid-column:1/-1; border:1px solid var(--black); background:var(--black); color:var(--white); display:grid; grid-template-columns:76px minmax(0,1fr); min-width:0; overflow:hidden; clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%) }
+.identity-badge > svg { align-self:center; padding:8px }
+.badge-data { min-width:0; border-left:1px solid var(--white); padding:9px 10px }
+.badge-data b { display:block; font:800 clamp(18px,3vw,34px)/1 var(--mincho); letter-spacing:-.04em }
+.badge-code { grid-column:1/-1; padding:5px 10px; border-top:1px solid var(--white); display:flex; justify-content:space-between; gap:4px 12px }
+.badge-code::after { content:""; width:48px; height:12px; background:repeating-linear-gradient(90deg,var(--white) 0 1px,transparent 1px 3px,var(--white) 3px 5px,transparent 5px 8px) }
+.mark-ruler { display:flex; flex-wrap:wrap; gap:5px 16px; align-items:center; border-bottom:1px solid var(--black); padding:0 0 6px }
+.mark-ruler::before { content:""; flex:1 0 40%; width:100%; height:8px; background:repeating-linear-gradient(90deg,var(--black) 0 1px,transparent 1px 12px) }
+.voice-plate { padding-block:68px 30px }
+.subtitle-frame { position:relative; background:linear-gradient(to bottom,#151515 0 1px,var(--black) 1px 100%) 0 0/100% 5px; min-height:225px; display:grid; place-items:center; padding:42px 17px 32px; border:1px solid #60605a }
+.subtitle-frame header { position:absolute; inset:7px 10px auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 10px; color:var(--gray) }
+.subtitle-frame h2 { font:inherit }
+.subtitle-frame p { background:var(--black); font:800 clamp(19px,3.45vw,45px)/1.2 var(--mincho); text-align:center; padding:4px 9px }
+.voice-table { width:100%; border-collapse:collapse; table-layout:fixed; text-align:left }
+.voice-table th,.voice-table td { padding:9px 10px; border-bottom:1px solid #43433e; vertical-align:top }
 .voice-table th { color:var(--green); font-weight:400 }
-.voice-table th:nth-child(2) { color:var(--red) }
-.boundary { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:var(--gutter); margin-top:16px }
-.boundary p { max-width:65ch }
-footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0 16px; margin-top:40px; border-top:1px solid var(--orange); color:var(--orange) }
+.voice-table th + th { color:var(--red) }
+.voice-table td:nth-child(2),.voice-table th:nth-child(2) { border-left:1px solid #43433e }
+.voice-table td:nth-child(2) { color:var(--gray) }
+.voice-table del { text-decoration-color:var(--red); text-decoration-thickness:1px }
+.reference-plate { margin-block:25px 29px; border-block:1px solid var(--orange); padding-block:8px 10px; display:grid; grid-template-columns:minmax(100px,25%) minmax(0,1fr); gap:8px 14px }
+.reference-plate h2 { color:var(--orange); font:inherit }
+.reference-plate p { max-width:91ch }
+footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:0 16px; border-top:1px solid var(--line); color:var(--orange) }
+@media (max-width:900px) {
+  .ink { padding-inline:6px; font-size:10px }
+  .mark-uses { grid-template-columns:1fr }
+  .identity-badge { grid-template-columns:49px minmax(0,1fr) }
+  .favicon-face { height:auto }
+}
+@media (max-width:740px) {
+  .ledger-plate { padding-block:44px 39px }
+  .cestus-title { grid-template-columns:minmax(0,1fr); row-gap:9px; padding-bottom:11px }
+  .cestus-title h2 { font-size:clamp(60px,24vw,132px) }
+  .cestus-title .tag { margin-bottom:6px }
+  .cestus-index { padding-left:8px }
+  .cestus-index .jp { font-size:15px }
+  .cestus-index p + p { margin-top:2px }
+  .ledger { margin-top:14px }
+  .ledger-layout { grid-template-columns:1fr }
+  .ledger-pane { padding:10px }
+  .ledger-pane + .ledger-pane { border-left:0; border-top:1px solid var(--orange) }
+  .ink-plate { grid-template-columns:repeat(12,minmax(0,1fr)); grid-template-rows:108px 54px 54px }
+  .ink { padding:6px 5px; font-size:10px }
+  .ink.black { grid-area:1/1/2/7 }
+  .ink.black h2 { font-size:clamp(34px,12vw,70px); padding-block:2px }
+  .ink.red { grid-area:1/7/2/13 }
+  .ink.orange { grid-area:2/1/3/8 }
+  .ink.white { grid-area:2/8/3/13 }
+  .ink.gray { grid-area:3/1/4/5 }
+  .ink.amber { grid-area:3/5/4/9 }
+  .ink.green { grid-area:3/9/4/13 }
+  .type-plate { padding-block:51px 52px }
+  .film { grid-template-columns:24px minmax(0,1fr) }
+  .film-bed { grid-template-columns:1fr; padding:9px; row-gap:13px }
+  .film-title h2 { margin-bottom:8px }
+  .film-title p { font-size:clamp(45px,27cqw,134px) }
+  .film-annotations { padding-left:8px }
+  .readout-sample { margin-left:24px; padding:8px; grid-template-columns:1fr }
+  .phase + .phase { padding-left:8px }
+  .takeover .sheet { grid-template-columns:67px minmax(0,1fr) 16px }
+  .fault-ident b { font-size:25px; white-space:nowrap }
+  .fault-main { padding-inline:6px }
+  .fault-stripes { background:repeating-linear-gradient(-52deg,var(--black) 0 5px,transparent 5px 14px) }
+  .terminal { margin-block:16px 38px; grid-template-columns:1fr }
+  .terminal figcaption { border-right:0; border-bottom:1px solid var(--line) }
+  .marks-plate { padding-block:12px 19px }
+  .press-sheet { grid-template-columns:1fr; gap:16px }
+  .construction { border:0; padding:0 }
+  .mark-uses { grid-template-columns:minmax(0,1fr) minmax(0,1fr) }
+  .voice-plate { padding-block:43px 24px }
+  .subtitle-frame { min-height:163px }
+  .voice-table th,.voice-table td { padding:6px }
+  .reference-plate { grid-template-columns:1fr; gap:5px }
+}
 @media (max-width:1050px) {
   .sheet { width:calc(100% - 56px) }
-  .entity { grid-template-columns:repeat(8,minmax(0,1fr)) }
-  .entity-main,.audience { grid-column:span 4 }
   .title-main { padding-left:18px }
   .title-field h1 { font-size:clamp(72px,24cqw,211px) }
-  .chapter { grid-template-columns:100px minmax(0,1fr); column-gap:18px }
-  .seal-board { padding-inline:28px }
 }
 @media (max-width:740px) {
   :root { --gutter:16px }
@@ -377,28 +470,7 @@ footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-item
   .trip-strip { grid-template-columns:auto 1fr auto; gap:0 6px }
   .trip-strip strong { padding-inline:4px }
   .trip-strip .mono { font-size:9px; letter-spacing:0 }
-  .chapter { display:block; margin-top:34px }
-  .rail { display:flex; gap:8px; align-items:baseline; padding:7px 0 0; border-right:0 }
-  .rail span:first-child { font-size:36px }
-  .rail span:last-child { margin-left:auto; border-top:0; padding:0 }
-  .seal-board { padding:14px 16px 18px }
-  .entity,.signals,.instrument-layout,.draft,.boundary { grid-template-columns:1fr }
-  .entity-main,.audience { grid-column:auto }
-  .entity-main,.draft-main { padding-right:0 }
-  .audience,.draft-main { border:0; padding-left:0 }
-  .type { border-left:0; padding-left:0 }
-  .tokens col:first-child { width:33px }
-  .tokens col:nth-child(2) { width:22% }
-  .tokens th,.tokens td { padding-inline:3px }
-  .chip { width:24px }
-  .tokens td:last-child,.token-number,.states { font-size:11px }
-  .states td,.states th { padding-inline:5px }
-  .states th:first-child { width:49px }
-  .draft-side { gap:10px }
-  .draft-side svg { width:122px }
-  .lockup { gap:9px }
-  .lockup svg { width:30px }
-  .voice-table { font-size:14px }
+
 }
 </style>
 </head>
@@ -443,82 +515,101 @@ footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-item
     </figure>
   </section>
 
-  <section class="sheet chapter" id="positioning">
-    <header class="rail mono"><span>01</span><h2>Company / Product</h2><span>TK.01</span></header>
-    <div class="entity">
-      <div class="entity-main">
-        <p class="intro">Show what’s known, where it came from, and what’s missing.</p>
-        <p><b>Cestus</b> is a Threadkeeper product: an append-only evidence ledger and investigation engine built first for public-records accountability. Reviewers can trace a claim to its source. A model can propose; a person sends every request.</p>
-        <p class="muted">Write “Cestus by Threadkeeper” where the company relationship matters. The existing memory tool retains its name until it is renamed. Use “the Threadkeeper memory tool” when the two meanings might be confused.</p>
+  <section class="plate ledger-plate sheet" id="positioning" aria-labelledby="product-title">
+    <header class="cestus-title">
+      <div><p class="tag mono">A Threadkeeper product</p><h2 id="product-title">CESTUS</h2></div>
+      <div class="cestus-index mono"><p><span class="jp" lang="ja">出典</span> / SOURCE</p><p>Evidence ledger for public-records investigations</p></div>
+    </header>
+    <figure class="ledger mono">
+      <figcaption class="ledger-heading"><b>CESTUS / EVIDENCE LEDGER</b><span>CASE 014 · SIMULATED RECORDS</span></figcaption>
+      <div class="ledger-layout">
+        <section class="ledger-pane" aria-labelledby="ledger-sources">
+          <h3 class="mono" id="ledger-sources">SOURCE INDEX / 03</h3>
+          <ol class="ledger-sources">
+            <li class="selected"><span>S-07</span><b>Fee estimate</b><span>LINKED / P. 10</span></li>
+            <li><span>S-08</span><b>Extension notice</b><span class="muted">INDEXED / P. 11</span></li>
+            <li><span>S-09</span><b>Attachment</b><span class="muted">UNREADABLE / P. 12</span></li>
+          </ol>
+        </section>
+        <section class="ledger-pane pane-trace" aria-labelledby="ledger-trace">
+          <h3 class="mono" id="ledger-trace">CLAIM → SOURCE TRACE</h3>
+          <dl><dt>CLM-021</dt><dd>The estimate lists 4 hours of staff time.</dd><dt>LOCATOR</dt><dd>S-07 / P. 10 / L. 08–09</dd></dl>
+          <div class="source-sheet">
+            <p class="letterhead">S-07 / FEE ESTIMATE / EXCERPT</p>
+            <div class="source-excerpt"><span class="line-numbers" aria-hidden="true">08<br>09</span><q>Staff time: 4 hours at the hourly rate listed below.</q></div>
+          </div>
+        </section>
+        <section class="ledger-pane" aria-labelledby="ledger-review">
+          <h3 class="mono" id="ledger-review">REVIEW QUEUE / 02</h3>
+          <ol class="queue">
+            <li><b class="pending">Q-04 / PENDING</b><span>Check the fee basis.</span></li>
+            <li><b class="hold">Q-05 / BLOCKED</b><span>Obtain a readable page 12.</span></li>
+          </ol>
+        </section>
       </div>
-      <dl class="audience">
-        <div><dt class="mono">A / Developers</dt><dd>Inspectable sources, agent state, and constraints</dd></div>
-        <div><dt class="mono">B / Teams buying for staff agents</dt><dd>Traceable evidence and explicit review boundaries</dd></div>
-        <div><dt class="mono">C / Individual AI power users</dt><dd>Relevant history and visible gaps</dd></div>
-      </dl>
-    </div>
+      <div class="ledger-foot"><span>APPEND-ONLY LOG</span><span>MODEL PROPOSES / PERSON SENDS</span></div>
+    </figure>
   </section>
 
-  <section class="sheet chapter" id="palette">
-    <header class="rail mono"><span>02</span><h2>Color / Type</h2><span>TK.02</span></header>
-    <div class="signals">
-      <div>
-        <table class="tokens">
-          <colgroup><col><col><col><col></colgroup>
-          <thead class="mono"><tr><th scope="col">INK</th><th scope="col">COLOR</th><th scope="col">HEX / RGB</th><th scope="col">USE</th></tr></thead>
-          <tbody>
-            <tr><td><i class="chip" style="--chip:var(--black)" aria-hidden="true"></i></td><th scope="row">Black</th><td class="mono token-number">#000000<br>0, 0, 0</td><td>Console</td></tr>
-            <tr><td><i class="chip" style="--chip:var(--white)" aria-hidden="true"></i></td><th scope="row">White</th><td class="mono token-number">#F6F3E7<br>246, 243, 231</td><td>Type / reversal</td></tr>
-            <tr><td><i class="chip" style="--chip:var(--orange)" aria-hidden="true"></i></td><th scope="row">Orange</th><td class="mono token-number">#FF6A00<br>255, 106, 0</td><td>Rules / coordinates</td></tr>
-            <tr><td><i class="chip" style="--chip:var(--amber)" aria-hidden="true"></i></td><th scope="row">Amber</th><td class="mono token-number">#FFC54D<br>255, 197, 77</td><td>Pending</td></tr>
-            <tr><td><i class="chip" style="--chip:var(--green)" aria-hidden="true"></i></td><th scope="row">Green</th><td class="mono token-number">#39FF14<br>57, 255, 20</td><td>Confirmed</td></tr>
-            <tr><td><i class="chip" style="--chip:var(--red)" aria-hidden="true"></i></td><th scope="row">Red</th><td class="mono token-number">#FF3040<br>255, 48, 64</td><td>Blocked / failed</td></tr>
-            <tr><td><i class="chip" style="--chip:var(--gray)" aria-hidden="true"></i></td><th scope="row">Gray</th><td class="mono token-number">#ABA99F<br>171, 169, 159</td><td>Annotation</td></tr>
-          </tbody>
-        </table>
-        <p class="side-note muted">Black letters on solid red or orange. Pair state colors with explicit text. Keep text at 4.5:1 contrast or better and off scanlines.</p>
-      </div>
-      <div class="type">
-        <article class="type-entry"><h3 class="mono">01 / Title and wordmark</h3><p class="mincho">EVIDENCE</p><p>Shippori Mincho B1 / 800. Scale titles to .75 width, .8 leading; uppercase short Latin titles only. Fallback: Noto Serif CJK JP, Georgia, serif.</p></article>
-        <article class="type-entry"><h3 class="mono">02 / Readout</h3><p class="readout mono">[ A-01 ] FILE 07 / P. 12</p><p>IBM Plex Mono / 400, 11–14 px. Align numbers. Use uppercase for states and short codes. Fallback: Consolas, monospace.</p></article>
-        <article class="type-entry"><h3 class="mono">03 / Reading</h3><p>System sans-serif, 16 px or larger. Keep explanations in sentence case. Write a Japanese label only where it translates a real field.</p></article>
-        <p class="side-note muted">Embedded Latin faces and used Japanese glyphs · SIL OFL 1.1.</p>
-      </div>
-    </div>
+  <section class="plate ink-plate mono" id="palette" aria-labelledby="ink-label">
+    <div class="ink black" style="--ink:var(--black)"><b>Surface / Black</b><h2 id="ink-label">COLOR</h2><span>#000000</span></div>
+    <div class="ink red" style="--ink:var(--red)"><b>Red / Blocked</b><span>#FF3040</span></div>
+    <div class="ink orange" style="--ink:var(--orange)"><b>Orange / Frame</b><span>#FF6A00</span></div>
+    <div class="ink white" style="--ink:var(--white)"><b>White / Type</b><span>#F6F3E7</span></div>
+    <div class="ink gray" style="--ink:var(--gray)"><b>Gray</b><span>#ABA99F</span></div>
+    <div class="ink amber" style="--ink:var(--amber)"><b>Amber</b><span>#FFC54D</span></div>
+    <div class="ink green" style="--ink:var(--green)"><b>Green</b><span>#39FF14</span></div>
   </section>
 
-  <section class="sheet chapter" id="instruments">
-    <header class="rail mono"><span>03</span><h2>Grid / Interface</h2><span>TK.03</span></header>
-    <div class="instrument-layout">
-      <ul class="spec-list">
-        <li><b class="mono">01 / Coordinate system</b>12 columns desktop, 8 tablet, 4 mobile. Start with 8 px spacing. Use 24 px desktop and 16 px mobile gutters. On mobile stack title, figure, then state.</li>
-        <li><b class="mono">02 / Instrument geometry</b>Draw state cells with six sides and calibrate fields with hairline rulers. Label simulated traces. Restrict scanlines to figures; no flashing.</li>
-        <li><b class="mono">03 / Escalation</b>Red interrupts the surface only for a genuinely blocked action. Say what failed and what to do next. A missing source does not mean no evidence exists.</li>
-      </ul>
-      <figure class="readout-board">
-        <figcaption class="readout-caption mono"><span>TAB 07 / Source coverage</span><span>Simulated</span></figcaption>
-        <svg viewBox="0 0 800 134" role="img" aria-labelledby="plot-title">
-          <title id="plot-title">Simulated source trace, showing a fall at the third state marker.</title>
-          <defs><pattern id="plot-grid" width="40" height="20" patternUnits="userSpaceOnUse"><path d="M0 0h40M0 0v20" fill="none" stroke="#583014"/></pattern></defs>
-          <path d="M0 0h800v134H0z" fill="url(#plot-grid)"/>
-          <path d="M24 82h45l12-21h20l8 12h20l12-25h43l12 13h35l10-20h24l12 29h23l13-14h32l11 22h34l18-12h26l14-21h36l19 24h32l12-13h25" fill="none" stroke="#39ff14" stroke-width="2"/>
-          <path d="M585 56l19 38h38l15 7h118" fill="none" stroke="#ff3040" stroke-width="2"/>
-          <g class="instrument"><path d="M141 19v98M383 19v98m202-98v98" stroke="#ff6a00" stroke-dasharray="3 4"/><text x="144" y="15">A-01</text><text x="386" y="15">B-04</text><text x="588" y="15">E-12</text></g>
-        </svg>
-        <table class="states mono"><thead><tr><th scope="col">ID</th><th scope="col">STATE</th><th scope="col">LOCATOR</th></tr></thead><tbody>
-          <tr class="ok"><th scope="row">A-01</th><td>Source linked</td><td>File 07 / P. 10</td></tr>
-          <tr class="warn"><th scope="row">B-04</th><td>Review pending</td><td>File 07 / P. 11</td></tr>
-          <tr class="err"><th scope="row">E-12</th><td>Source missing</td><td>File 07 / P. 12</td></tr>
-        </tbody></table>
-      </figure>
+  <section class="plate type-plate sheet" id="type" aria-labelledby="type-label">
+    <div class="film">
+      <div class="film-rail mono"><span>TK / TITLE CARD / 01</span></div>
+      <div class="film-bed">
+        <div class="film-title"><h2 class="mono" id="type-label">TYPE / DISPLAY</h2><p><span>SOURCE</span> <span>ON</span> <span>RECORD</span></p></div>
+        <dl class="film-annotations mono">
+          <dt>FACE</dt><dd>Shippori Mincho B1 / 800</dd>
+          <dt>SET</dt><dd>Horizontal scale .65<br>Leading .80</dd>
+          <dt>INK</dt><dd>#F6F3E7 on #000000</dd>
+        </dl>
+      </div>
     </div>
+    <div class="readout-sample mono"><b>IBM PLEX MONO<br>REGULAR / 12 PX</b><pre>CLK   REC  LOCATOR   STATE
+14:06 S-07 P.10 L.08 LINKED
+14:09 S-08 P.11      INDEXED
+14:15 S-09 P.12      UNREADABLE</pre></div>
   </section>
 
-  <section class="chapter seal-board" id="marks">
-    <header class="rail mono"><span>04</span><h2>Mark drawings</h2><span>TK.04 / 2 STUDIES</span></header>
-    <div class="draft">
-      <figure class="draft-main">
-        <svg viewBox="0 0 690 414" role="img" aria-labelledby="draft-title draft-desc">
+  <section class="plate interface-plate" id="instruments" aria-labelledby="sequence-label">
+    <div class="sheet">
+      <header class="sequence-head mono"><h2 class="tag mono" id="sequence-label">Interface / Escalation</h2><span class="muted">SIMULATION · FILE 07</span></header>
+      <ol class="standby-sequence">
+        <li class="phase ok"><span class="mono">A-01 / NORMAL</span><b>Source linked</b><p class="mono">File 07 / P. 10</p></li>
+        <li class="phase pending"><span class="mono">B-04 / PENDING</span><b>Review pending</b><p class="mono">File 07 / P. 11</p></li>
+      </ol>
+    </div>
+    <div class="takeover">
+      <div class="sheet">
+        <div class="fault-ident"><p class="mono">BLOCKED</p><b>E-12</b></div>
+        <div class="fault-main"><p class="mono">SOURCE MISSING / <span class="jp" lang="ja">保留</span></p><strong>HOLD</strong><p class="mono">Obtain a readable page 12 before review.</p></div>
+        <div class="fault-stripes" aria-hidden="true"></div>
+      </div>
+    </div>
+    <figure class="sheet terminal mono">
+      <figcaption>TERMINAL / ILLUSTRATIVE CLI</figcaption>
+      <pre><span class="prompt">$</span> cestus evidence show S-09
+record  S-09   file 07 / p. 12
+state   <span class="flag">E-12   SOURCE MISSING</span>
+next    attach readable page; request not sent</pre>
+    </figure>
+  </section>
+
+  <section class="plate marks-plate" id="marks" aria-labelledby="marks-label">
+    <div class="sheet">
+      <header class="mark-header mono"><h2 class="mono" id="marks-label">CONTINUITY / PRESS SHEET</h2><span>A / 01</span></header>
+      <svg width="0" height="0" aria-hidden="true" style="position:absolute"><symbol id="continuity-sigil" viewBox="0 0 120 120"><path fill="currentColor" d="M12 38 60 10l48 28v14L60 80 36 66V52l24 14 36-21L60 24 24 45v28l36 21 36-21v-8l12-7v22l-48 28-48-28Z"/></symbol></svg>
+      <div class="press-sheet">
+        <figure class="construction">
+          <svg viewBox="0 0 690 414" role="img" aria-labelledby="draft-title draft-desc">
           <title id="draft-title">Continuity construction and clear space</title><desc id="draft-desc">A hexagonal ribbon is shown on an oblique construction grid. A dashed rectangle marks twelve units of clear space beyond the ribbon.</desc>
           <defs>
             <pattern id="draft-grid" width="64" height="112" patternUnits="userSpaceOnUse">
@@ -540,39 +631,45 @@ footer { display:flex; flex-wrap:wrap; justify-content:space-between; align-item
             <text x="83" y="18">A / 01</text><text x="615" y="400" text-anchor="end">CONSTRUCTION · NOT FOR PRODUCTION</text>
           </g>
         </svg>
-        <figcaption><div class="drawing-id mono"><b>A / CONTINUITY</b><span>RECOMMENDED</span></div><p class="draft-note">A single ribbon turns through a hexagonal perimeter and back toward its source. Construction: 12-unit horizontal steps and 7-unit vertical rises; 14-unit vertical thickness on the slanted course.</p></figcaption>
-      </figure>
-      <div class="draft-side">
-        <figure>
-          <svg viewBox="0 0 120 120" role="img" aria-label="Register: three offset diagonal traces"><path fill="currentColor" d="M20 90V50L76 18v18L36 59v22zm25 12V64l45-26v18L61 73v20zm26 0V79l33-19v18L88 87v15z"/></svg>
-          <figcaption><div class="drawing-id mono"><b>B / REGISTER</b><span>ALTERNATE</span></div><p class="draft-note">Three offset traces share a diagonal and stay individually readable.</p></figcaption>
+          <figcaption class="mono">MASTER DRAWING / 12u CLEAR SPACE</figcaption>
         </figure>
-        <p class="draft-note">Give each mark 12 units of clear space beyond its visible edge. Minimum width: 24 px digital or 8 mm print. Use black on White, or White on black. No rotation, gradients, glow, or stroke-only rendering. Name standalone marks for assistive technology.</p>
+        <div class="mark-uses">
+          <figure><div class="app-face"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#continuity-sigil"/></svg></div><figcaption class="mono">01 / APP ICON</figcaption></figure>
+          <figure>
+            <div class="favicon-face mono" aria-hidden="true">
+              <div><svg width="16" height="16" viewBox="12 10 96 98"><use href="#continuity-sigil" width="120" height="120"/></svg>16</div>
+              <div><svg width="24" height="24" viewBox="12 10 96 98"><use href="#continuity-sigil" width="120" height="120"/></svg>24</div>
+              <div><svg width="32" height="32" viewBox="12 10 96 98"><use href="#continuity-sigil" width="120" height="120"/></svg>32</div>
+            </div>
+            <figcaption class="mono">02 / FAVICON TRIALS<br>16 / 24 / 32 PX</figcaption>
+          </figure>
+          <figure class="identity-badge">
+            <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#continuity-sigil"/></svg>
+            <div class="badge-data"><p class="mono">THREADKEEPER / FIELD ID</p><b>Evidence review</b></div>
+            <p class="badge-code mono"><span>03 / BADGE</span><span>TK–07</span></p>
+          </figure>
+        </div>
       </div>
+      <p class="mark-ruler mono"><span>12u CLEAR</span><span>24 PX MIN / STANDARD MARK</span><span>BLACK / WHITE</span></p>
     </div>
-    <figure style="margin-top:24px">
-      <div class="lockup"><svg viewBox="0 0 120 120" aria-hidden="true"><path fill="currentColor" d="M12 38 60 10l48 28v14L60 80 36 66V52l24 14 36-21L60 24 24 45v28l36 21 36-21v-8l12-7v22l-48 28-48-28Z"/></svg><b>THREADKEEPER</b></div>
-      <figcaption class="draft-note mono">A / horizontal lockup · optical center · at least 12u between mark and name</figcaption>
-    </figure>
   </section>
 
-  <section class="sheet chapter" id="voice">
-    <header class="rail mono"><span>05</span><h2>Voice</h2><span>TK.05</span></header>
-    <p class="side-note">Lead with the observed state. Separate sources from conclusions and drafts from actions. Give the next action if there is one.</p>
-    <table class="voice-table" aria-label="Voice examples"><thead class="mono"><tr><th scope="col">DO / STATE WHAT HAPPENED</th><th scope="col">DON’T / OVERCLAIM</th></tr></thead><tbody>
-      <tr><td>“Four source records found. Two need review.”</td><td>“Complete intelligence acquired.”</td></tr>
-      <tr><td>“Source missing. Page 12 could not be read.”</td><td>“No evidence exists.”</td></tr>
-      <tr><td>“Draft ready. Review before sending.”</td><td>“Request sent.” when only a draft exists</td></tr>
-      <tr><td>“Open file 07, page 12.”</td><td>“Engage the evidence subsystem.”</td></tr>
+  <section class="plate voice-plate sheet" id="voice" aria-labelledby="voice-label">
+    <div class="subtitle-frame">
+      <header class="mono"><h2 id="voice-label">VOICE / SUBTITLE TRACK</h2><span>00:00:14:06</span></header>
+      <p>“Four source records found.<br>Two need review.”</p>
+    </div>
+    <table class="voice-table mono" aria-label="Voice examples"><thead><tr><th scope="col">DO / STATE WHAT HAPPENED</th><th scope="col">DON’T / OVERCLAIM</th></tr></thead><tbody>
+      <tr><td>“Four source records found. Two need review.”</td><td><del>“Complete intelligence acquired.”</del></td></tr>
+      <tr><td>“Source missing. Page 12 could not be read.”</td><td><del>“No evidence exists.”</del></td></tr>
+      <tr><td>“Draft ready. Review before sending.”</td><td><del>“Request sent.”</del> when only a draft exists</td></tr>
+      <tr><td>“Open file 07, page 12.”</td><td><del>“Engage the evidence subsystem.”</del></td></tr>
     </tbody></table>
   </section>
 
-  <section class="sheet chapter" id="reference">
-    <header class="rail mono"><span>06</span><h2>Reference boundary</h2><span>TK.06</span></header>
-    <div class="boundary">
-      <p>Draw on the compressed Mincho title cards and alert hierarchy of <i>Neon Genesis Evangelion</i>. Translate the underlying principles: concentrate information, switch to emergency red only when the state changes, and use actual translations in mixed-script labels.</p>
-      <p class="muted">Do not use NERV names as branding, franchise marks, fig leaf, exact layouts, alerts, overlays, taglines, screenshots or character art. Do not imply endorsement. Clear the new mark before adoption. Do not carry over Threadkeeper’s gold, engraved type, lock and key, or projector/dial motif.</p>
-    </div>
+  <section class="plate reference-plate sheet mono" id="reference" aria-labelledby="reference-label">
+    <h2 id="reference-label">REFERENCE BOUNDARY</h2>
+    <p>Evangelion: typographic and interface principles only. No franchise marks, assets, exact layouts, or implied endorsement. Threadkeeper artwork is original; clear the mark before adoption.</p>
   </section>
 </main>
 <footer class="sheet mono"><span>TK/02B · END OF SPECIFICATION</span><a href="#top">Back to title ↑</a></footer>

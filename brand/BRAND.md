@@ -77,8 +77,8 @@ Clear the chosen company mark before adoption. This is a clean break from the ex
 
 ## Variation B
 
-[Open the offline preview](brand-preview-b.html) or see the [title plate](screenshots/b/hero.png), [desktop](screenshots/b/desktop.png), and [mobile](screenshots/b/mobile.png).
+[Open the offline preview](brand-preview-b.html), the [full desktop page](screenshots/b/desktop.png), or the [mobile page](screenshots/b/mobile.png). Detail views: [title plate](screenshots/b/hero.png), [Cestus ledger](screenshots/b/ledger.png), [escalation](screenshots/b/interface.png), and [Continuity press sheet](screenshots/b/marks.png).
 
 - **Title plate:** Black Mincho lettering steps across a full-width red field, with an orange verification band and a vertical bilingual context rail. This is a presentation treatment, not a change to product alert semantics.
-- **Layout:** A horizontal strip of three hexagonal states replaces the split opening. Large chapter numbers live on a left rail at desktop widths and move above the content on mobile.
-- **Unchanged:** The Continuity mark uses the original geometry. The guide, state vocabulary, and voice examples are the same as in Revision 02.
+- **Application plates:** The Cestus ledger shows a simulated fee estimate, a passage linked to a claim, and a review queue. Color appears in unequal fields; type appears as a title card and a monospaced readout. A red takeover demonstrates a blocked action. The CLI is illustrative, not a shipped command.
+- **Unchanged:** The original Continuity geometry appears in the construction drawing, app icon, favicon trials, and badge. The 16 px favicon is a legibility trial, not a change to the 24 px standard minimum. The existing state vocabulary and voice examples stay the same.
