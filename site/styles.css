@@ -185,6 +185,7 @@ mark{background:#ffc54d;color:var(--black);padding:0 3px}
   .missing-paper{grid-template-columns:34px 1fr;gap:12px;min-height:210px}.missing-glyph{font-size:40px}.missing-paper p{font-size:15px}.missing-paper .mono{font-size:9px}
   .approach-inner{grid-template-columns:20px minmax(0,1fr);gap:0 16px;padding-block:21px 26px}.approach-rail{grid-row:1/span 2;font-size:8px;padding-block:7px;gap:20px}
   .approach-title{padding-top:0}.approach-title .eyebrow{font-size:9px;max-width:30ch}.approach-title h2{font-size:28cqw;margin-block:25px 30px;line-height:.9}
+  .approach-title h2 span{transform:scaleX(.62)}
   .approach-title h2 span:nth-child(2){margin-left:5cqw}.approach-title h2 span:nth-child(3){margin-left:10cqw}
   .approach-copy{border-left:0;border-top:1px solid var(--black);padding:20px 0 0;gap:16px}.approach-copy .lead{font-size:26px;max-width:18ch}.approach-copy>p:not(.lead){font-size:16px}.audience-note{margin-top:0;padding-top:14px}.audience-note>.mono{font-size:9px}.audience-note p+p{font-size:14px}
   .human-boundary{padding-block:52px 38px}.boundary-grid{grid-template-columns:1fr;gap:23px;margin-top:20px}.boundary-grid h2{font-size:31px}.boundary-grid p{font-size:16px}
