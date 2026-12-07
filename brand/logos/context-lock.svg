@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Context Lock — Threadkeeper primary concept</title>
+  <desc id="desc">Two opposed square brackets connected by a rising diagonal.</desc>
+  <path fill="#ff6038" d="M8 8h40v12H20v28H8zm80 80H48V76h28V48h12zM23 64l41-41 9 9-41 41z"/>
+</svg>
