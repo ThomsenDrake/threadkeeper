@@ -26,32 +26,33 @@ enables the Worker's `workers.dev` address; it has no production routes or custo
 domains.
 
 From the repository root, run `pnpm site:check` to package and validate locally
-without uploading. For a Cloudflare preview, use the account that owns the
-zone, confirm `threadkeeper-marketing-site` is unused (or already this preview
-with no production bindings), then run `pnpm exec wrangler deploy`. Open the
-public `workers.dev` URL from Wrangler and verify the new homepage and its
-assets there. Do not run that command against a Worker bound to the live domain.
+without uploading. The [Cloudflare preview](https://threadkeeper-marketing-site.drake-t.workers.dev/)
+is public. To refresh it before cutover, authenticate to the account that owns
+the zone, confirm the Worker still has no production bindings, then run
+`pnpm exec wrangler deploy` and verify the homepage and its assets at the preview
+URL. Do not run that command against a Worker bound to the live domain.
 
 ### Live cutover — approval required
 
-First inspect the Cloudflare zone's apex DNS, Worker routes and custom domains,
-Pages domains, and redirects. Public DNS only shows the Cloudflare proxy, not
-the existing origin or bindings. Record the current apex route if it exists
-and verify that no other apex paths must keep reaching the old origin.
+The apex is an active custom domain on the `threadkeeper-website` Pages project,
+with a proxied CNAME to `threadkeeper-website.pages.dev`. The only Worker route
+in the zone is `threadkeep.si/pitch*`, served by `threadkeeper-pitch`. A separate
+redirect rule sends `www.threadkeep.si` to the apex, preserving the path and
+query string. Recheck these bindings before cutover.
 
 After approval, in **Workers & Pages → threadkeeper-marketing-site → Settings →
-Domains & Routes**, add the apex route `threadkeep.si/*` in the `threadkeep.si`
-zone (or change that exact route's Worker if it already exists). This leaves
-the existing proxied DNS and origin in place and leaves `www` alone. Confirm
-that no more-specific or protocol-scoped routes would shadow the new route;
-if the existing setup does not allow this single route change, stop and
-resolve the conflict before switching. Do not delete any DNS records or Pages
-bindings to force it through.
+Domains & Routes → Add → Route**, select the `threadkeep.si` zone and add exactly
+`threadkeep.si/*`. Use **Route**, not **Custom Domain**, so the Pages binding and
+DNS remain in place for rollback. The more specific `threadkeep.si/pitch*` route
+keeps precedence; the `www` redirect is unchanged. If the bindings no longer
+match the above, stop and recheck the route plan rather than removing DNS or
+Pages bindings.
 
-Verify that `https://threadkeep.si/` serves the new site and that
-`https://www.threadkeep.si/` still redirects to it. To roll back, remove only
-the new route, or point it back to the previous Worker if it was reassigned.
-Verify both URLs again.
+Verify that `https://threadkeep.si/` serves the new homepage and that
+`https://www.threadkeep.si/` still redirects to it. Confirm
+`https://threadkeep.si/pitch` still responds with the pitch PDF. To roll back,
+remove only the new `threadkeep.si/*` route; the existing Pages project resumes
+serving the apex. Verify all three URLs again.
 
 Fonts are the same Latin subsets embedded in the approved brand preview,
 self-hosted here with their SIL Open Font License notices in `assets/fonts/OFL.txt`.
