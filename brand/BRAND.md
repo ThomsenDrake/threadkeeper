@@ -56,6 +56,8 @@ These are alternate company marks, not separate product logos. Allow at least **
 
 ## 05 / Voice
 
+**Company tagline:** The agentic context company
+
 Lead with the observed state. Distinguish a source from a conclusion; distinguish a proposed action from one already taken. End with the next action when one exists.
 
 | Do | Don’t |
@@ -69,7 +71,7 @@ Use compact labels in diagnostics. Use plain sentences in explanations. Never sp
 
 ## 06 / Reference boundary
 
-The typographic reference is the compressed, high-contrast Mincho of *Neon Genesis Evangelion* title cards. The interface reference is the visual grammar of its NERV consoles: clipped diagnostic geometry, fine rules, mixed scripts, dense state readouts, and abrupt shifts to emergency red. Translate those principles into new geometry, wording and layouts. Do not use franchise logos, NERV’s fig leaf, screenshots, exact layouts, alerts, overlays, character art, taglines, or marks; do not imply endorsement.
+The typographic reference is the compressed, high-contrast Mincho of *Neon Genesis Evangelion* title cards. The interface reference is the visual grammar of its NERV consoles: clipped diagnostic geometry, fine rules, dense state readouts, and abrupt shifts to emergency red. Translate those principles into new geometry, wording and layouts. Do not use franchise logos, NERV’s fig leaf, screenshots, exact layouts, alerts, overlays, character art, taglines, or marks; do not imply endorsement.
 
 Background reading: [Monotype / Fontworks on Matisse EB](https://fontworks.co.jp/column/394/) and [Peiran Tan on the show’s title cards and interfaces](https://fontsinuse.com/uses/28760/neon-genesis-evangelion).
 
