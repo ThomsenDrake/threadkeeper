@@ -74,3 +74,11 @@ The typographic reference is the compressed, high-contrast Mincho of *Neon Genes
 Background reading: [Monotype / Fontworks on Matisse EB](https://fontworks.co.jp/column/394/) and [Peiran Tan on the show’s title cards and interfaces](https://fontsinuse.com/uses/28760/neon-genesis-evangelion).
 
 Clear the chosen company mark before adoption. This is a clean break from the existing gold, engraved type, lock-and-key and projector/dial identity.
+
+## Variation B
+
+[Open the offline preview](brand-preview-b.html) or see the [title plate](screenshots/b/hero.png), [desktop](screenshots/b/desktop.png), and [mobile](screenshots/b/mobile.png).
+
+- **Title plate:** Black Mincho lettering steps across a full-width red field, with an orange verification band and a vertical bilingual context rail. This is a presentation treatment, not a change to product alert semantics.
+- **Layout:** A horizontal strip of three hexagonal states replaces the split opening. Large chapter numbers live on a left rail at desktop widths and move above the content on mobile.
+- **Unchanged:** The Continuity mark uses the original geometry. The guide, state vocabulary, and voice examples are the same as in Revision 02.
