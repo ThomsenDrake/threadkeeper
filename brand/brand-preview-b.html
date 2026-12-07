@@ -233,7 +233,7 @@ a:focus-visible { outline:2px solid var(--amber); outline-offset:3px }
 .title-rail span { writing-mode:vertical-rl; text-orientation:mixed }
 .title-rail .jp { font-size:21px }
 .title-rail::after { content:""; flex:0 0 51px; width:13px; background:repeating-linear-gradient(0deg,var(--black) 0 1px,transparent 1px 4px) }
-.title-main { display:grid; min-width:0; container-type:inline-size; padding:14px 8px 15px 28px; overflow:clip }
+.title-main { display:grid; grid-template-columns:minmax(0,1fr); min-width:0; container-type:inline-size; padding:14px 8px 15px 28px; overflow:clip }
 .title-meta { justify-self:start; display:flex; flex-wrap:wrap; align-items:center; gap:2px 14px; border-bottom:1px solid currentColor; padding-bottom:4px }
 .title-field h1 { font:800 clamp(96px,24cqw,211px)/.81 var(--mincho); letter-spacing:-.073em; margin:20px 0 22px -7px }
 .title-field h1 span { display:block; transform:scaleX(.68); transform-origin:left center; width:max-content }
