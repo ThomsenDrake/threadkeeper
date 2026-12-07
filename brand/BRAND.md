@@ -32,11 +32,11 @@ Open [the full preview](brand-preview.html) locally, without a server or network
 
 Use black lettering on solid red or orange. On black, reserved state colors always accompany explicit text. Aim for WCAG AA contrast (4.5:1) for reading text and never place it over scanlines.
 
-- **Title and wordmark:** Shippori Mincho B1 ExtraBold (800; fallbacks: Noto Serif CJK JP, Georgia, serif). Use white on black, uppercase for short Latin titles, about 74–188 px on title cards, approximately .75 horizontal scale and .8 line height. Break the title deliberately, not into a regular ladder of headings. Use the one-line name for the lockup.
+- **Title and wordmark:** Shippori Mincho B1 ExtraBold (800; fallbacks: Georgia, serif). Use white on black, uppercase for short titles, about 74–188 px on title cards, approximately .75 horizontal scale and .8 line height. Break the title deliberately, not into a regular ladder of headings. Use the one-line name for the lockup.
 - **Readout:** IBM Plex Mono Regular (400; fallbacks: Consolas, monospace), 11–14 px. Align numbers and labels on a common axis. Uppercase only short codes and states.
-- **Prose:** Platform sans-serif at 16 px or larger, sentence case. Real Japanese labels translate the adjacent instrument labels: 文脈 (context), 出典 (source), 照合 (verification), 保留 (hold). No decorative or invented Japanese.
+- **Prose:** Platform sans-serif at 16 px or larger, sentence case.
 
-Both fonts are available through Google Fonts under SIL OFL 1.1. The preview embeds Latin faces plus the Japanese glyphs it uses, with notices in the HTML source.
+Both fonts are available through Google Fonts under SIL OFL 1.1. The previews embed the Latin faces, with notices in the HTML source.
 
 ## 03 / Grid and instruments
 
@@ -79,6 +79,6 @@ Clear the chosen company mark before adoption. This is a clean break from the ex
 
 [Open the offline preview](brand-preview-b.html), the [full desktop page](screenshots/b/desktop.png), or the [mobile page](screenshots/b/mobile.png). Detail views: [title plate](screenshots/b/hero.png), [Cestus ledger](screenshots/b/ledger.png), [escalation](screenshots/b/interface.png), and [Continuity press sheet](screenshots/b/marks.png).
 
-- **Title plate:** Black Mincho lettering steps across a full-width red field, with an orange verification band and a vertical bilingual context rail. This is a presentation treatment, not a change to product alert semantics.
+- **Title plate:** Black Mincho lettering steps across a full-width red field, with an orange verification band and a vertical context rail. This is a presentation treatment, not a change to product alert semantics.
 - **Application plates:** The Cestus ledger shows a simulated fee estimate, a passage linked to a claim, and a review queue. Color appears in unequal fields; type appears as a title card and a monospaced readout. A red takeover demonstrates a blocked action. The CLI is illustrative, not a shipped command.
 - **Unchanged:** The original Continuity geometry appears in the construction drawing, app icon, favicon trials, and badge. The 16 px favicon is a legibility trial, not a change to the 24 px standard minimum. The existing state vocabulary and voice examples stay the same.
