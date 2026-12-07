@@ -33,8 +33,8 @@ svg{display:block;width:100%;height:auto}
 .title-main{min-width:0;container-type:inline-size;padding:19px 24px 24px 32px;overflow:clip}
 .title-meta{display:table;border-bottom:1px solid currentColor;padding-bottom:6px;text-transform:uppercase;letter-spacing:.08em}
 h1{font:800 clamp(110px,25.5cqw,236px)/.83 var(--title);letter-spacing:-.075em;margin:25px 0 26px -7px}
-h1 span{display:block;width:max-content;transform:scaleX(.7);transform-origin:left center}
-h1 span+span{margin-left:12cqw}
+h1 span{display:block;width:max-content;transform:scaleX(.64);transform-origin:left center}
+h1 span+span{margin-left:10cqw}
 .title-caption{border-top:1px solid currentColor;padding-top:11px;max-width:49ch;font-size:17px;line-height:1.45}
 .title-caption p:first-child{font-weight:750;margin-bottom:4px}
 .hero-reference{border-left:1px solid var(--black);display:flex;flex-direction:column;justify-content:space-between;padding:18px 0 23px 20px}
@@ -157,7 +157,7 @@ mark{background:#ffc54d;color:var(--black);padding:0 3px}
   .title-inner{grid-template-columns:24px minmax(0,1fr);min-height:0}
   .title-rail{grid-row:1/span 2;font-size:9px;padding-block:12px}.title-rail::after{height:35px;width:9px}
   .title-main{padding:14px 0 19px 15px}.title-meta{font-size:10px;letter-spacing:.025em;padding-bottom:5px}
-  h1{font-size:28cqw;margin:22px 0 24px -3px;line-height:.87}h1 span{transform:scaleX(.72)}h1 span+span{margin-left:6cqw}
+  h1{font-size:28cqw;margin:22px 0 24px -3px;line-height:.87}h1 span{transform:scaleX(.64)}h1 span+span{margin-left:5cqw}
   .title-caption{font-size:15px;line-height:1.5;padding-top:10px;max-width:35ch;padding-right:7px}
   .title-caption p:first-child{font-size:16px;font-weight:650;margin-bottom:6px}
   .hero-reference{grid-column:2;flex-direction:row;align-items:center;gap:4px;border-left:0;border-top:1px solid var(--black);padding:5px 0 5px 15px}
