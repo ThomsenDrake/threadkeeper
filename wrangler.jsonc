@@ -1,9 +1,17 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "threadkeeper-marketing-site",
+  "name": "threadkeeper-marketing-site-preview",
+  "main": "./site-worker/index.ts",
   "compatibility_date": "2026-12-07",
   "workers_dev": true,
   "assets": {
-    "directory": "./site"
-  }
+    "directory": "./site",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [{
+    "binding": "WAITLIST",
+    "database_name": "threadkeeper-waitlist",
+    "database_id": "709f46bb-9251-4393-845b-b3a6a414a636",
+    "migrations_dir": "./site-worker/migrations"
+  }]
 }
